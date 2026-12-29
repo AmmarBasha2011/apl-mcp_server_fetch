@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mcp_server_fetch للغة APL
 
 مكتبة mcp_server_fetch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_server_fetch`.
